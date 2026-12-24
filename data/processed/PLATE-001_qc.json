@@ -1,0 +1,42 @@
+{
+  "plate_id": "PLATE-001",
+  "source_sha256": "ba6170d0150316c5455e0d693a97040013a3ff493a3235bbf15bdbecaf8fa182",
+  "passed": false,
+  "rules": [
+    {
+      "rule": "has_96_unique_wells",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "no_duplicate_wells",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "no_overflow_or_missing",
+      "passed": false,
+      "failed": [
+        "A1 (562 nm) overflow",
+        "A2 (562 nm) overflow",
+        "E9 (562 nm) missing",
+        "F12 (540 nm) missing"
+      ]
+    },
+    {
+      "rule": "blanks_are_low",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "replicates_agree",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "standards_increase",
+      "passed": true,
+      "failed": []
+    }
+  ]
+}

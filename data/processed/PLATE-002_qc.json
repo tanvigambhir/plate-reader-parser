@@ -1,0 +1,37 @@
+{
+  "plate_id": "PLATE-002",
+  "source_sha256": "b28a87892b1e5a08c96692f9b4a5809140129d83ca27951e669da849ec20219f",
+  "passed": true,
+  "rules": [
+    {
+      "rule": "has_96_unique_wells",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "no_duplicate_wells",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "no_overflow_or_missing",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "blanks_are_low",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "replicates_agree",
+      "passed": true,
+      "failed": []
+    },
+    {
+      "rule": "standards_increase",
+      "passed": true,
+      "failed": []
+    }
+  ]
+}
